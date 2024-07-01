@@ -10,7 +10,9 @@ R2Dtool offers three main plotting functions:
 2. `plotMetaJunction`: Shows the distribution of RNA features around splice junctions (only on spliced transcripts)
 3. `plotMetaCodon`: Displays the distribution of RNA features around start or stop codons (only on protein-coding transcripts)
 
-Each of these functions is implemented as a separate R script, all of which operate on the the output of ```r2d annotate```.
+Each of these functions is implemented as a separate R script, all of which operate on the the output of ```r2d annotate```. 
+
+**Note:**```annotate``` must be called with the -H flag, since column headers are required to specify which columns can be used to filter for significant RNA features (see below)
 
 For general usage, the plots can be generated using the ```r2d plot...``` commands from the Rust-based command-line interface, as described in the README. The source Rscript for each plot is available at   ```./scripts/R2_plot[type].R``` and can be modified and used directly if greater customisation is required. 
 
