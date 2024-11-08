@@ -112,13 +112,15 @@ This plot allows you to visualize how RNA features are distributed across differ
 
 ## plotMetaJunction
 
-This function creates a plot showing the distribution of RNA features around splice junctions.
+This function creates a plot showing the distribution of RNA features around splice junctions. By default, the plot shows the proportions of features when junctions are at specific distances from sites, e.g. the sites are shown at x = 0 and the coordinates of the junctions are indicated on the plot. 
 
 ### Usage
 
 ```
-r2d plotMetaJunction -i <input_file> -o <output_file> -f <filter_field> -u <cutoff> -t <cutoff_type> [-c <confidence_method>] [-s <save_table>]
+r2d plotMetaJunction -i <input_file> -o <output_file> -f <filter_field> -u <cutoff> -t <cutoff_type> [-c <confidence_method>] [-s <save_table>] [-r]
 ```
+
+The -r flag reverses the x-axis, so the positions of junctions are shown at x = 0, and the distance to the nearest m6A sites is indicated on the x-axis. An example is shown on the README page. 
 
 ### Plot Description
 
